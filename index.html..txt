@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francisco José Tobar Caballero | Maestro Especialista</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --text: #333;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        .container { max-width: 1000px; margin: 20px auto; background: white; display: flex; flex-wrap: wrap; box-shadow: 0 0 20px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; }
+        
+        /* Columna Izquierda (Sidebar) */
+        .sidebar { background-color: var(--primary); color: white; width: 300px; padding: 40px 20px; }
+        .profile-img { width: 180px; height: 180px; border-radius: 50%; border: 4px solid white; display: block; margin: 0 auto 20px; object-fit: cover; }
+        .sidebar h2 { font-size: 1.2rem; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 10px; margin-top: 30px; }
+        .sidebar p { font-size: 0.9rem; margin: 10px 0; }
+        .sidebar a { color: #abd4f1; text-decoration: none; }
+        .tag { background: rgba(255,255,255,0.1); padding: 4px 8px; border-radius: 4px; display: inline-block; margin: 3px; font-size: 0.8rem; }
+
+        /* Columna Derecha (Contenido Principal) */
+        .main-content { flex: 1; padding: 40px; min-width: 300px; }
+        .header { border-bottom: 3px solid var(--secondary); padding-bottom: 20px; margin-bottom: 30px; }
+        .header h1 { margin: 0; color: var(--primary); font-size: 2.2rem; line-height: 1.1; }
+        .header p { margin: 10px 0 0; font-weight: bold; color: var(--secondary); font-size: 1.1rem; }
+        
+        section { margin-bottom: 30px; }
+        h3 { color: var(--primary); border-left: 5px solid var(--secondary); padding-left: 15px; text-transform: uppercase; font-size: 1.1rem; margin-bottom: 15px; }
+        .item { margin-bottom: 20px; }
+        .item-header { display: flex; justify-content: space-between; font-weight: bold; color: #444; }
+        .item-sub { color: var(--secondary); font-weight: bold; font-size: 0.9rem; margin-bottom: 5px; }
+        .item-desc { font-size: 0.95rem; text-align: justify; }
+        ul { padding-left: 20px; margin: 5px 0; font-size: 0.95rem; }
+
+        @media (max-width: 768px) {
+            .container { flex-direction: column; margin: 0; }
+            .sidebar { width: auto; text-align: center; }
+            .item-header { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- BARRA LATERAL -->
+    <div class="sidebar">
+        <!-- Puedes sustituir este placeholder por tu foto real en GitHub más adelante -->
+        <img src="https://via.placeholder.com/180" alt="Francisco José Tobar" class="profile-img">
+        
+        <h2>CONTACTO</h2>
+        <p>☎ 669 643 743</p>
+        <p>✉ <small>franciscotobarcaballero@gmail.com</small></p>
+        <p>📍 Torrijos (Toledo)</p>
+        <p>🔗 <a href="https://linkedin.com/in/francisco-josé-tobar-docente" target="_blank">Mi LinkedIn</a></p>
+
+        <h2>IDIOMAS</h2>
+        <p><strong>Español:</strong> Nativo</p>
+        <p><strong>Inglés:</strong> B2 (Trinity College)<br>
+        <small>Uso profesional diario (2016–2023)</small></p>
+
+        <h2>COMPETENCIAS DIGITALES</h2>
+        <div class="tag">Google Workspace</div>
+        <div class="tag">Canva</div>
+        <div class="tag">Genially</div>
+        <div class="tag">PDI</div>
+        <div class="tag">Gamificación</div>
+
+        <h2>OTROS DATOS</h2>
+        <p>• Carné de conducir (B)</p>
+        <p>• Disponibilidad inmediata</p>
+        <p>• Movilidad completa</p>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="main-content">
+        <div class="header">
+            <h1>FRANCISCO JOSÉ TOBAR CABALLERO</h1>
+            <p>MAESTRO DE EDUCACIÓN PRIMARIA E INFANTIL<br>ESPECIALISTA EN ATENCIÓN A LA DIVERSIDAD E INCLUSIÓN</p>
+        </div>
+
+        <section>
+            <h3>Sobre Mí</h3>
+            <p class="item-desc">Maestro vocacional especializado en Atención a la Diversidad e Inclusión, con más de 800 horas de práctica docente directa. Aporto gestión de aula, recursos didácticos adaptados, inglés B2 certificado y dominio de herramientas digitales educativas.</p>
+        </section>
+
+        <section>
+            <h3>Experiencia Laboral</h3>
+            <div class="item">
+                <div class="item-header">
+                    <span>Docente en Prácticas (Infantil y Primaria)</span>
+                    <span>2002 – 2013</span>
+                </div>
+                <div class="item-sub">CEIP Villa de Torrijos, Alfonso VI, Medalla Milagrosa y Divina Pastora</div>
+                <ul class="item-desc">
+                    <li>Más de 800 horas de intervención directa en aula[cite: 4].</li>
+                    <li>Creación de unidades didácticas adaptadas a diferentes ritmos[cite: 4].</li>
+                    <li>Gestión de grupos heterogéneos y atención a alumnado con NEE[cite: 4].</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span>Asistente de Tienda (Comunicación Bilingüe)</span>
+                    <span>2016 – 2023</span>
+                </div>
+                <div class="item-sub">Trama Media, S.A.</div>
+                <p class="item-desc">Gestión comercial íntegra en inglés con clientes internacionales. Consolidación de nivel B2 y resolución de conflictos[cite: 4].</p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span>Monitor y Director de Actividades</span>
+                    <span>1998 – 2003</span>
+                </div>
+                <p class="item-desc">Planificación de dinámicas de grupo y programas de ocio educativo para menores[cite: 4].</p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Formación Académica</h3>
+            <div class="item">
+                <div class="item-header">
+                    <span>Máster en Atención a la Diversidad</span>
+                    <span>2013 – 2014</span>
+                </div>
+                <div class="item-sub">Universidad Antonio de Nebrija</div>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <span>Diplomatura en Magisterio (Primaria e Infantil)</span>
+                    <span>2001 – 2005</span>
+                </div>
+                <div class="item-sub">UCLM (Universidad de Castilla-La Mancha)</div>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <span>Técnico Superior en Psicología Infantil y Juvenil</span>
+                    <span>2012</span>
+                </div>
+                <div class="item-sub">Universidad Antonio de Nebrija</div>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <span>DECA y DEI (Habilitaciones Religión)</span>
+                    <span>2018 / 2005</span>
+                </div>
+                <div class="item-sub">Conferencia Episcopal Española</div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Actividad Cultural</h3>
+            <p class="item-desc"><strong>Artes Escénicas (2012 – Actualidad):</strong> Interpretación, técnica vocal y expresión oral en compañía de teatro local. Habilidades aplicables a la comunicación en el aula[cite: 4].</p>
+        </section>
+    </div>
+</div>
+
+<footer style="text-align: center; color: #888; font-size: 0.8rem; margin: 20px 0;">
+    &copy; 2024 Francisco José Tobar Caballero | Maestro Especialista
+</footer>
+
+</body>
+</html>
